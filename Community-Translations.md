@@ -4,10 +4,15 @@ If you wish to help, even if you are not a programmer, [create an issue](https:/
 
 As for the answers please put them in this order(either in a txt file or in the issue):
 N/a
+
 Strongly Disagree
+
 Disagree
+
 Neither Agree or Disagree
+
 Agree
+
 Strongly Agree
 
 Thank you!
